@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de Satisfaccion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Encuesta de satisfaccion</h1>
+    <h2>Cadena de Restaurantes BuenSabor</h2>
+
+    <div class="Nombress">
+        <div class="Parte1">
+            <p>Nombre del Cliente</p>
+            <input type="text" id="Nombre">
+        </div>
+        <div class="Parte2">
+            <p>Sucursal Visitada</p>
+            <input type="text" id="Sucur">
+        </div>
+    </div>
+    <div class="Parte3">
+        <p>Aspecto a Evaluar</p>
+        <p>(Calif 1-5)</p>
+        <p>(Porcentaje)</p>
+        <div class="cajas">
+            <div class="Texto">
+                  <div class="Caja">Calidad de la comida</div>
+            </div>
+            <div class="Side">
+                  <input type="number" id="Q1">
+                  <input type="Number" id="Q2">
+            </div>
+            <div class="Texto">
+                  <div class="Caja">Atencion del personal</div>
+            </div>
+            <div class="Side">
+                  <input type="number" id="Q3">
+                  <input type="Number" id="Q4">
+            </div>
+            <div class="Texto">
+                  <div class="Caja">Tiempo de espera</div>
+            </div>
+            <div class="Side">
+                  <input type="number" id="Q5">
+                  <input type="Number" id="Q6">
+            </div>
+            <div class="Texto">
+                  <div class="Caja">Limpieza del local</div>
+            </div>
+            <div class="Side">
+                  <input type="number" id="Q7">
+                  <input type="Number" id="Q8">
+            </div>
+            <div class="Texto">
+                  <div class="Caja">Relacion Calidad/precio</div>
+            </div>
+            <div class="Side">
+                  <input type="number" id="Q9">
+                  <input type="Number" id="Q10">
+            </div>
+            <div class="actual">
+                <div> Suma Actual de pesos</div>
+                <div id="Actual"></div>
+            </div>
+            
+
+
+        
+
+
+
+            </div>
+        </div>
+        <button id="boton">Calcular satisfaccion</button>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
